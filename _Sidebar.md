@@ -1,4 +1,4 @@
-#Home
+#[[Home]]
 #Template Editor
   * [[User Interface]]
   * [[Plugins]]
