@@ -1,5 +1,5 @@
 #[[Home]]
-#Template Editor
+#[[Template Editor]]
   * [[User Interface]]
   * [[Plugins]]
   * [[Resolution Slider]]
