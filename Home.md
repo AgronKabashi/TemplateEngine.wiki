@@ -1,6 +1,6 @@
 Welcome to the TemplateEngine Wiki!
 
-#Template Editor
+#[[Template Editor]]
   * [[User Interface]]
   * [[Plugins]]
   * [[Resolution Slider]]
