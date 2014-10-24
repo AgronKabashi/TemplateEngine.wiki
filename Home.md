@@ -1,6 +1,9 @@
 Welcome to the TemplateEngine Wiki!
 
-#[[User Stories]]
+#User Stories
+  * [[UI/UX prototyping]]
+  * [[Applications]]
+  * [[CMS]]
 
 #[[Template Editor]]
   * [[User Interface]]
