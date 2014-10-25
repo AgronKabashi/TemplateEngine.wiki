@@ -1,1 +1,4 @@
-The Resolution Slider helps you manage your resolutions and gives you live feedback when switching between them. To switch between resolutions, simply drag the slider or click on a specific resolution block.
+The Resolution Slider helps you manage your resolutions and gives you live feedback when switching between them. To switch between resolutions, simply drag the slider or click on a specific resolution.
+![](http://i.imgur.com/fncCNW6.png)
+
+Whenever you make any changes to a control, those changes will only apply for the active resolution. This gives you the power to fully customize the look and feel of a control for any resolution.
