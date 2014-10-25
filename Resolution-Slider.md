@@ -1,0 +1,1 @@
+The Resolution Slider helps you manage your resolutions and gives you live feedback when switching between them. To switch between resolutions, simply drag the slider or click on a specific resolution block.
