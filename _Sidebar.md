@@ -2,8 +2,9 @@
 
 #User Stories
   * [[UI/UX prototyping]]
-  * [[Applications]]
+  * [[SPAs]]
   * [[CMS]]
+  * [[Animated Web Comics]]
 
 #[[Template Editor]]
   * [[User Interface]]
