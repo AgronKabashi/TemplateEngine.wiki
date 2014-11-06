@@ -6,7 +6,8 @@
   * [[CMS]]
   * [[Animated Web Comics]]
 
-#[[Template Editor]]
+#Template Editor
+  * [[Overview]]
   * [[User Interface]]
   * [[Plugins]]
   * [[Resolution Slider]]
