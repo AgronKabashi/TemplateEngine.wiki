@@ -9,6 +9,6 @@ Welcome to the TemplateEngine Wiki!
 #Template Editor
   * [[Overview]]
   * [[User Interface]]
-  * [[Plugins]]
+  * [[Creating Custom Plugins]]
   * [[Resolution Slider]]
   * [[Control Properties]]
