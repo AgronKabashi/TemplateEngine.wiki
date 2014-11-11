@@ -1,4 +1,4 @@
-A control acts as a container, it simply contains generic properties that control how it should be rendered (see [[Control-Properties]]). It does however also have a plugin bound to it that determines the function of the control. One plugin could make it act as a simple text container while another could render charts, it's all up to the developer. 
+A control is a container, it simply contains generic properties that define how the control should be rendered (see [[Control-Properties]]). It does however also have a plugin bound to it that determines the function of the control. One plugin could make it act as a simple text container while another could render charts, it's all up to the developer. 
 
 TemplateEngine comes bundled with a few plugins that perform common functions such as placing text, embedding video and so on but that doesn't stop you from creating your own plugins.
 
