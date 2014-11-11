@@ -7,7 +7,7 @@ Simply follow the steps below to add your own creation!
 ###Preplanning
   1. Decide on what your control should do
   1. Decide on a name
-  1. Decide on the category - Is it a generic control? Navigation? Social media? You can use any name but the following already exist and can be used:
+  1. Decide on a category - Is it a generic control? Navigation? Social media? You can use any name but the following already exist and can be used:
     - Basic
     - Navigation
     - SocialMedia
