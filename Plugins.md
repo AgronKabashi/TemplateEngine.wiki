@@ -4,7 +4,7 @@ TemplateEngine comes bundled with a few plugins that perform common functions su
 
 Simply follow the steps below to add your own creation!
 
-##Preplanning
+###Preplanning
   1. Decide on what your control should do
   1. Decide on a name
   1. Decide on the category - Is it a generic control? Navigation? Social media? You can use any name but the following already exist and can be used:
@@ -12,6 +12,6 @@ Simply follow the steps below to add your own creation!
     - Navigation
     - SocialMedia
 
-##Create files
+###Create files
   1. Place your code under TemplateEngine/Controller/ControlPlugin/__{CATEGORYNAME}__/__{CONTROLNAME}__.js
   1. ---
