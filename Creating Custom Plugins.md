@@ -34,5 +34,5 @@ Make sure you specify a unique controllerId as this will be used to identify you
 ###Register your control as available
 The final step is to let both TemplateEngine and TemplateEditor know that your control exists. This step depends on the type of provider you are using for fetching templates.
 
-  - TemplateLocalStorageProvider: Add your control info to collection returned by the GetControlPlugins method in _TemplateEngine/Service/TemplateLocalStorageProvider.js_. Make sure that the Id property is unique.
-  - TemplateRestProvider/[TemplateEngine.Backend](https://github.com/AgronKabashi/TemplateEngine.Backend) solution: Add your control info to the _Cerberus.TemplateEngine.ControlPlugin_ table
+  - _TemplateLocalStorageProvider:_ Add your control info to the collection returned by the GetControlPlugins method in _TemplateEngine/Service/TemplateLocalStorageProvider.js_. Make sure that the Id property is unique.
+  - _TemplateRestProvider/[TemplateEngine.Backend](https://github.com/AgronKabashi/TemplateEngine.Backend) solution:_ Add your control info to the _Cerberus.TemplateEngine.ControlPlugin_ table
