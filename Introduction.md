@@ -1,5 +1,3 @@
-###TemplateEngine – And what it can do for you
-
 Picture this.
 
 You have been working on a project for a while and it has been smooth sailing. Most of the work has been done on the backend since you are still waiting for the marketing firm/graph-monkeys to deliver the designs.
