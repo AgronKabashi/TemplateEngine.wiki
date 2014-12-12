@@ -10,6 +10,8 @@
 #Template Editor
   * [[Overview]]
   * [[User Interface]]
-  * [[Creating Custom Plugins]]
   * [[Resolution Slider]]
   * [[Control Properties]]
+
+###Template Engine
+  * [[Creating Custom Plugins]]
