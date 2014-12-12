@@ -13,5 +13,5 @@
   * [[Resolution Slider]]
   * [[Control Properties]]
 
-###Template Engine
+#Template Engine
   * [[Creating Custom Plugins]]
