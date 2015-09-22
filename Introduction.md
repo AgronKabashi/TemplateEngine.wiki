@@ -15,7 +15,7 @@ So what are the problems?
   - Gradients. Just. Plain. Awful. Good luck getting it to look the same, even if you know the colors and offsets.
 The list goes on and on but the point I am trying to make here is that designs coming from designers will often lead to unnecessary extra work for developer.
 
-The list goes on! What if we could leverage all this work to the designers and content administrators and have the developer focus on functionality rather than esthetics? Let’s face it, not many have an innate talent where they can analyze an image and immediately figure out how to replicate it in HTML and CSS.
+What if we could leverage all this work to the designers and content administrators and have the developer focus on functionality rather than esthetics? Let’s face it, not many have an innate talent where they can analyze an image and immediately figure out how to replicate it in HTML and CSS.
 
 That's where TemplateEngine comes into the picture. This tool is composed of two things: a renderer for rendering a collection of web components and an editor for helping you compose and customize the web components.
 
