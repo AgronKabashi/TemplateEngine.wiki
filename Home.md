@@ -11,7 +11,7 @@ Welcome to the TemplateEngine Wiki!
   * [[Overview]]
   * [[User Interface]]
   * [[Resolution Slider]]
-  * [[Control Properties]]
+  * [[Component Properties]]
 
 ###Template Engine
   * [[Creating Custom Plugins]]
