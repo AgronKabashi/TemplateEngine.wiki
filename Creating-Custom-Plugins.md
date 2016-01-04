@@ -13,24 +13,25 @@ Simply follow the steps below to add your own creation!
     - socialmedia
 
 ###Create files
-  1. Add the control's code under _templateengine/controller/component/_ ___{CATEGORYNAME}___ _/_ ___{CONTROLNAME}.js___
-  1. Add the control's view under _templateEngine/view/component/_ ___{CATEGORYNAME}___ _/_ ___{CONTROLNAME}.html___
+  1. Add the component's code under _templateengine/controller/component/_ ___{CATEGORYNAME}___ _/_ ___{COMPONENTNAME}.js___
+  1. Add the component's view under _templateEngine/view/component/_ ___{CATEGORYNAME}___ _/_ ___{COMPONENTNAME}.html___
 
 ### Define your Controller
-You can place whatever you want in the code file, as long as you define a controller responsible for your control like so:
+You can place whatever you want in the code file, as long as you define a controller responsible for your component like so:
 
     angular
       .module("Cerberus.TemplateEngine")
       .controller("[YOURUNIQUECONTROLLERID]", [
         "$scope",
         function ($scope) {
+          // Do stuff
         }
       ]);
 
 Make sure you specify a unique controllerId as this will be used to identify your component and inject it. TemplateEngine uses namespaces (i.e. Cerberus.TemplateEngine.Controller.Component.{CATEGORY}.{CONTROLNAME}) as identifiers but you are free to use your own.
 
 ###Register your component as available
-The final step is to let both TemplateEngine and TemplateEditor know that your control exists. This step depends on the type of provider you are using for fetching templates.
+The final step is to let both TemplateEngine and TemplateEditor know that your component exists. This step depends on the type of provider you are using for fetching templates.
 
   - __templateLocalStorageProvider:__ Add your component info to the collection returned by the getComponentPlugins method in _templateEngine/service/templateLocalStorageProvider.js_. Make sure that the id property is unique.
   - __templateRestProvider/[TemplateEngine.Backend](https://github.com/AgronKabashi/TemplateEngine.Backend) solution:__ Add your control info to the _Cerberus.TemplateEngine.ControlPlugin_ table
