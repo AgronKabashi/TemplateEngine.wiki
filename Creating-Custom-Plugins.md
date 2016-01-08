@@ -22,8 +22,8 @@ You can place whatever you want in the code file, as long as you define a contro
     angular
       .module("Cerberus.TemplateEngine")
       .controller("[YOURUNIQUECONTROLLERID]", [
-        "$scope",
-        function ($scope) {
+        "Dependency1",
+        function (dependency1, ...) {
           // Do stuff
         }
       ]);
