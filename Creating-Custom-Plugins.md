@@ -13,7 +13,7 @@ Simply follow the steps below to add your own creation!
     - socialmedia
 
 ###Create files
-  1. Add the component's code under _templateengine/controller/component/_ ___{CATEGORYNAME}___ _/_ ___{COMPONENTNAME}.js___
+  1. Add the component's controller under _templateengine/controller/component/_ ___{CATEGORYNAME}___ _/_ ___{COMPONENTNAME}.js___
   1. Add the component's view under _templateEngine/view/component/_ ___{CATEGORYNAME}___ _/_ ___{COMPONENTNAME}.html___
 
 ### Define your Controller
