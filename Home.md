@@ -14,4 +14,4 @@ Welcome to the TemplateEngine Wiki!
   * [[Component Properties]]
 
 ###Template Engine
-  * [[Creating Custom Plugins]]
+  * [[Creating Custom Components]]
