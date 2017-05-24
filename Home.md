@@ -1,17 +1,17 @@
 Welcome to the TemplateEngine Wiki!
 
-###[[Introduction]]
-###User Stories
+### [[Introduction]]
+### User Stories
   * [[UI/UX prototyping]]
   * [[SPAs]]
   * [[CMS]]
   * [[Animated Web Comics]]
 
-###Template Editor
+### Template Editor
   * [[Overview]]
   * [[User Interface]]
   * [[Resolution Slider]]
   * [[Component Properties]]
 
-###Template Engine
+### Template Engine
   * [[Creating Custom Components]]
